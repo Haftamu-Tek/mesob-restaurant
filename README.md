@@ -1,4 +1,5 @@
-Mesob Restaurant Website
+Mesob Restaurant 
+visit website https://haftamu-tek.github.io/mesob-restaurant/
 
 This is my web development assignment project, where I created a simple website for "Mesob Restaurant" using HTML, CSS, and JavaScript.
 
