@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mesob Restaurant | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">Mesob<span> Restaurant</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container page-main">
+    <section class="page-intro">
+      <p class="eyebrow">We would love to hear from you</p>
+      <h1>Contact Us</h1>
+      <p>For questions about this website project, you can use the contact information below.</p>
+    </section>
+    <section class="contact-layout">
+      <div class="contact-card">
+        <h2>Contact information</h2>
+        <div class="contact-line"><span>Email</span><a href="mailto:mesobrestaurant@gmail.com">mesobrestaurant@gmail.com</a></div>
+        <div class="contact-line"><span>Location</span><p>Mekelle, Tigray</p></div>
+        <div class="contact-line"><span>Address</span><p>Mekelle 1ይ ወያነ</p></div>
+        <img class="contact-image" src="images/restaurant-exterior.jpg" alt="Exterior of Mesob Restaurant in Mekelle" loading="lazy">
+      </div>
+      <div class="contact-card">
+        <h2>Send a message</h2>
+        <p class="form-note">please give us your comment.</p>
+        <form id="contact-form">
+          <label for="visitor-name">Your name</label>
+          <input id="visitor-name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="visitor-email">Email address</label>
+          <input id="visitor-email" name="email" type="email" placeholder="Enter your email" required>
+          <label for="visitor-message">Message</label>
+          <textarea id="visitor-message" name="message" rows="5" placeholder="Write your message" required></textarea>
+          <button class="button" type="submit">Send message</button>
+          <p id="form-message" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-content"><p>© <span id="year"></span> Mesob Restaurant</p><p>Traditional Tigrayan food · Mekelle, Ethiopia</p></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
